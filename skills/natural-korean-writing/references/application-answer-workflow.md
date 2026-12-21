@@ -16,6 +16,8 @@ The writer and independent reviewer must not omit a core stage based on their ro
 
 Read the form and original-delivery references only when those actions are in scope. A writing or review assignment does not by itself authorize form entry, saving, uploading, downloading, or submission. Preserve the current action-specific authorization and completion states.
 
+For a host that executes the workflow, use the [application review graph and revision loop](application-review-graph.md). Its checks complement the required reading and substantive reviews above.
+
 ## Select experiences against the complete prompt
 
 Continue in [planning and evidence](application-planning.md#select-experiences-against-the-complete-prompt).
