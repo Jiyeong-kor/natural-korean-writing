@@ -116,6 +116,20 @@ APPROVED_INSERTIONS = {
 }
 
 
+# 여러 문단에 걸친 추가는 다음 원본 문단까지의 정확한 범위만 허용합니다.
+APPROVED_BLOCK_INSERTIONS = {
+    "planning": (
+        b"Check the actual first paragraph again after rearranging it.\n\n",
+        b"When the user requests an explanation of the composition",
+        "fde0b086eac77b14f4bec141f7f6b3e995d4b8fa02a33950c33eace44e108591",
+    ),
+    "review": (
+        b"from a bad verdict alone.\n\n",
+        b"After accepted corrections, keep one canonical version",
+        "dfdbde109f8b6d47245f4459214c4529e117deeeef037e359a69a1d2a9ccce3d",
+    ),
+}
+
 class ApplicationWorkflowTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -137,6 +151,14 @@ class ApplicationWorkflowTests(unittest.TestCase):
                 _, sections = paths.profile_parts(data)
                 self.assertEqual(tuple(sections), headings)
                 actual = b"".join(sections.values())
+                if stage in APPROVED_BLOCK_INSERTIONS:
+                    anchor, following, digest = APPROVED_BLOCK_INSERTIONS[stage]
+                    self.assertEqual(actual.count(anchor), 1)
+                    self.assertEqual(actual.count(following), 1)
+                    start = actual.index(anchor) + len(anchor)
+                    end = actual.index(following, start)
+                    self.assertEqual(hashlib.sha256(actual[start:end]).hexdigest(), digest)
+                    actual = actual[:start] + actual[end:]
                 for anchor, prefix, digest in APPROVED_INSERTIONS.get(stage, ()):
                     self.assertEqual(actual.count(anchor), 1)
                     start = actual.index(anchor) + len(anchor)
