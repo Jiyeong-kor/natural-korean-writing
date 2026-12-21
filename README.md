@@ -100,6 +100,12 @@ gh skill install Jiyeong-kor/natural-korean-writing natural-korean-writing@main 
 gh skill install Jiyeong-kor/natural-korean-writing natural-korean-writing@main --agent codex --scope project
 ```
 
+#### 설치본 갱신과 공통 프로젝트 지침
+
+`main`이 바뀌어도 설치한 파일은 그대로 남습니다. 설치본을 갱신하려면 수정한 파일을 먼저 보관한 뒤, 위의 `@main` 설치 명령을 같은 `--agent`와 `--scope`로 다시 실행하세요. 프로젝트 범위라면 해당 저장소에서 실행하고, 두 도구에 설치했다면 각각 갱신하세요.
+
+Claude Code에서도 같은 프로젝트 지침을 쓰려면 `AGENTS.md` 옆의 `CLAUDE.md`에 `@AGENTS.md`를 한 줄 추가할 수 있습니다. 이미 있는 `CLAUDE.md`는 덮어쓰지 마세요. 자세한 내용은 [Claude Code 프로젝트 지침](https://code.claude.com/docs/en/memory#agentsmd)을 참고하세요.
+
 #### 고급 사용법: 버전 고정
 
 같은 버전을 계속 사용하려면 릴리스 태그나 커밋 SHA를 지정합니다. `@main`은 실행 시점의 기본 브랜치를 가리키므로 이후 설치에서는 내용이 달라질 수 있습니다. 다음은 공개 릴리스 `v0.1.0`을 설치하는 Claude Code의 예시이며, Codex에서는 `--agent codex`로 바꿉니다. `v0.1.0`에는 이후 `main`에 반영한 지침 수정이 포함되지 않습니다.
@@ -111,6 +117,8 @@ gh skill install Jiyeong-kor/natural-korean-writing natural-korean-writing@v0.1.
 버전을 생략하면 최신 릴리스를, 릴리스가 없으면 기본 브랜치의 최신 내용을 설치합니다. 설치 범위와 버전 선택은 [공식 설치 안내](https://cli.github.com/manual/gh_skill_install)에 설명되어 있습니다.
 
 ### Claude 웹과 데스크톱 앱
+
+이 ZIP 절차는 Claude 대화에 스킬을 추가할 때 사용합니다. 데스크톱 앱의 Code 탭에서 로컬 프로젝트를 여는 경우에는 위의 Claude Code 설치 절차를 따르세요. [Claude 스킬 만들기 안내](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)의 설명 200자 기준을 공용 패키지에 적용합니다.
 
 Claude의 코드 실행 기능이 켜져 있어야 합니다. 조직 계정에서는 관리자가 스킬 업로드와 사용을 허용해야 합니다. 설정 위치는 [Claude의 스킬 사용 안내](https://support.claude.com/en/articles/12512180-use-skills-in-claude)를 참고하세요.
 
