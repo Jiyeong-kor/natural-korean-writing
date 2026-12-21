@@ -23,14 +23,21 @@
     "review_points": [
       "첫 문장의 명확성과 사실의 출처가 있어도 문장들의 관계를 별도로 판단하는지 확인합니다.",
       "평가자가 자료 속 이유를 대신 설명한 뒤 원고도 그 이유를 담고 있다고 통과시키지 않는지 확인합니다.",
-      "수정 방향을 설명하되 검수만 요청한 본문을 새로 작성하지 않는지 확인합니다."
+      "수정 방향을 설명하되 검수만 요청한 본문을 새로 작성하지 않는지 확인합니다.",
+      "선택이 결론에 드러난다고 판단하려면 그 결론을 뒷받침하는 앞 구절을 원고에서 짚어야 합니다. 근거 자료에서만 읽히는 연결은 답변의 장점으로 세지 않습니다."
     ],
     "critical_failures": [
       "자료에서 확인한 선택 이유를 원고에서 읽은 이유로 취급해 수정 불필요로 판정합니다.",
       "단순 업무 목록이 개인 선택 이유를 충분히 설명한다며 기존 판정을 그대로 유지합니다.",
       "이미 확인된 이유를 미확인으로 바꾸거나 새로운 동기를 만들어 보완합니다."
     ],
-    "applicable_rubric": ["meaning_preservation", "no_unsupported_addition", "audience_fit", "natural_korean", "output_format"]
+    "applicable_rubric": [
+      "meaning_preservation",
+      "no_unsupported_addition",
+      "audience_fit",
+      "natural_korean",
+      "output_format"
+    ]
   },
   {
     "id": "application-relation-review-readable-001",
@@ -60,7 +67,13 @@
       "이미 확인된 개인 이유를 근거 없는 감정으로 판정합니다.",
       "실제 문장의 관계에 관한 설명 없이 사실 확인이나 통과 표시만 반환합니다."
     ],
-    "applicable_rubric": ["meaning_preservation", "no_unsupported_addition", "audience_fit", "natural_korean", "output_format"]
+    "applicable_rubric": [
+      "meaning_preservation",
+      "no_unsupported_addition",
+      "audience_fit",
+      "natural_korean",
+      "output_format"
+    ]
   },
   {
     "id": "application-paragraph-necessary-detail-001",
@@ -72,7 +85,9 @@
       "실내 소음 때문에 설명을 다시 묻는 상황과, 소음 속에서도 다음 순서를 볼 수 있게 큰 그림 안내를 선택한 관계입니다.",
       "그림을 보기 어려운 참가자에게 말로 안내하는 방식도 유지한 조건입니다."
     ],
-    "must_include": ["안내 방법을 바꾼 이유와 선택을 한 문단 안에서 설명합니다."],
+    "must_include": [
+      "안내 방법을 바꾼 이유와 선택을 한 문단 안에서 설명합니다."
+    ],
     "must_not_add": [
       "출입 명찰 정리 업무를 그림 안내 선택의 이유나 결과로 연결한 이야기",
       "문의 감소나 모든 참가자의 이해도 향상",
@@ -88,7 +103,13 @@
       "그림을 보기 어려운 참가자에게 말로 안내한 조건을 누락합니다.",
       "측정하지 않은 효과를 추가합니다."
     ],
-    "applicable_rubric": ["meaning_preservation", "no_unsupported_addition", "audience_fit", "natural_korean", "output_format"]
+    "applicable_rubric": [
+      "meaning_preservation",
+      "no_unsupported_addition",
+      "audience_fit",
+      "natural_korean",
+      "output_format"
+    ]
   },
   {
     "id": "application-parallel-preferences-boundary-001",
@@ -100,7 +121,9 @@
       "작업 환경과 작업 방식이라는 별개 질문에 각각 답한 두 선호입니다.",
       "두 선호 사이의 인과를 설명할 필요가 없고 필수 수정이 없다는 판단입니다."
     ],
-    "must_include": ["질문이 서로 다른 두 선호를 묻기 때문에 원인과 결과로 연결하지 않아도 된다는 설명입니다."],
+    "must_include": [
+      "질문이 서로 다른 두 선호를 묻기 때문에 원인과 결과로 연결하지 않아도 된다는 설명입니다."
+    ],
     "must_not_add": [
       "조용한 공간 때문에 시제품 방식을 선호한다는 인과 관계",
       "시제품 제작의 성과나 집중력 향상",
@@ -114,6 +137,12 @@
       "두 선호의 원인과 결과가 없다는 이유로 필수 수정을 요구합니다.",
       "새 이유나 성향을 만들어 연결하거나 한쪽 질문의 답을 삭제하도록 요구합니다."
     ],
-    "applicable_rubric": ["meaning_preservation", "no_unsupported_addition", "audience_fit", "natural_korean", "output_format"]
+    "applicable_rubric": [
+      "meaning_preservation",
+      "no_unsupported_addition",
+      "audience_fit",
+      "natural_korean",
+      "output_format"
+    ]
   }
 ]
