@@ -1,6 +1,6 @@
 # Application Answer Workflow
 
-Read this entire index, then read the stage references required for the current role and task. All roles follow the entrypoint's required context and punctuation guidance. Writers and substantive reviewers also read the [application prose profile](profile-application.md). Keep working records private unless the user requests them. These are decisions tied to the actual application, not headings to paste into every answer. All examples in the linked stage references are fictional.
+Read this entire index, then read the stage references required for the current role and task. All roles follow the entrypoint's required context and punctuation guidance. Writers and substantive reviewers also read the [application prose profile](profile-application.md). Keep working records private unless the user requests them. These are decisions tied to the actual application, not headings to paste into every answer. The stage references use fictional examples. The executable workflow guide separately labels its de-identified excerpts from actual writing.
 
 ## Required reading by task
 
