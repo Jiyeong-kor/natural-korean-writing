@@ -1,6 +1,6 @@
 # Application Answer Workflow
 
-Read this entire index, then read the stage references required for the current role and task. All roles follow the entrypoint's required context and punctuation guidance. Writers and substantive reviewers also read the [application prose profile](profile-application.md). Keep working records private unless the user requests them. These are decisions tied to the actual application, not headings to paste into every answer. All examples in the linked stage references are fictional.
+Read this entire index, then read the stage references required for the current role and task. All roles follow the entrypoint's required context and punctuation guidance. Writers and substantive reviewers also read the [application prose profile](profile-application.md). Keep working records private unless the user requests them. These are decisions tied to the actual application, not headings to paste into every answer. The stage references use fictional examples. The executable workflow guide separately labels its de-identified excerpts from actual writing.
 
 ## Required reading by task
 
@@ -15,6 +15,8 @@ Read this entire index, then read the stage references required for the current 
 The writer and independent reviewer must not omit a core stage based on their role name. The writer must establish the question-to-evidence and duty-to-evidence connections before drafting, then verify their passages in the current answer. The independent reviewer must examine the same source evidence, considered candidates, actual passages, and complete same-company answer set; the writer's summary or verdict does not replace that work. Missing evidence remains a stated limit rather than a passed check.
 
 Read the form and original-delivery references only when those actions are in scope. A writing or review assignment does not by itself authorize form entry, saving, uploading, downloading, or submission. Preserve the current action-specific authorization and completion states.
+
+For a host that executes the workflow, use the [application review graph and revision loop](application-review-graph.md). Its checks complement the required reading and substantive reviews above.
 
 ## Select experiences against the complete prompt
 
