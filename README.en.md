@@ -102,6 +102,12 @@ For the current project only, run inside its Git repository:
 gh skill install Jiyeong-kor/natural-korean-writing natural-korean-writing@main --agent codex --scope project
 ```
 
+#### Refresh installed copies and share project instructions
+
+Merging changes into `main` does not update files already installed. Back up local edits, then rerun the `@main` command above using the same `--agent` and `--scope`. For project scope, run it from that repository. Refresh each tool separately if you installed the skill for both.
+
+To share the same project instructions with Claude Code, add `@AGENTS.md` on its own line in a `CLAUDE.md` file next to `AGENTS.md`. Preserve existing `CLAUDE.md` content. See [Claude Code project instructions](https://code.claude.com/docs/en/memory#agentsmd).
+
 #### Advanced: pin a version
 
 Specify a release tag or commit SHA to keep using the same version. `@main` follows the default branch at installation time, so later installations can receive different content. This example installs release `v0.1.0` for Claude Code; replace the agent flag with `--agent codex` for Codex. `v0.1.0` does not include later instruction changes on `main`:
@@ -113,6 +119,8 @@ gh skill install Jiyeong-kor/natural-korean-writing natural-korean-writing@v0.1.
 Without a version, the CLI selects the latest release or, if none exists, the default branch HEAD. See the [installation manual](https://cli.github.com/manual/gh_skill_install) for scope and version behavior.
 
 ### Claude web and desktop app
+
+Use the ZIP steps to add the skill to Claude conversations. For a local project in the desktop app’s Code tab, use the Claude Code setup above. The shared package follows the 200-character description limit in [Claude’s custom skill guide](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
 
 Enable code execution in Claude. For organization accounts, an administrator must allow skill uploads and use. See [Claude's skill guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) for the settings.
 
