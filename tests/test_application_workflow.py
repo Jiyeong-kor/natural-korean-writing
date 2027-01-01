@@ -106,6 +106,8 @@ APPROVED_INSERTIONS = {
         ),
     ),
     "review": (
+        (b"Report unresolved limits instead of rushing an unreviewed new draft into use.\n\n",
+         b"For each material sentence", "93e301ad7f18895a0a9a5cec4d68eda98035ae489796f24b15e602fc9fff6550"),
         (
             b"This application review is separate from the repository's benchmark protocol, "
             b"whose reviewers receive only their prescribed evaluation inputs.\n\n",
@@ -121,7 +123,7 @@ APPROVED_BLOCK_INSERTIONS = {
     "planning": (
         b"Check the actual first paragraph again after rearranging it.\n\n",
         b"When the user requests an explanation of the composition",
-        "fde0b086eac77b14f4bec141f7f6b3e995d4b8fa02a33950c33eace44e108591",
+        "c843fb1cd8a8b944f158c7198ed5f4a96941aa7a7e443ddb3e88452b2baeef55",
     ),
     "review": (
         b"from a bad verdict alone.\n\n",

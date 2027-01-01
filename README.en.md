@@ -53,9 +53,11 @@ Artifact rules now use a [profile index](skills/natural-korean-writing/reference
 
 ## Installation
 
+[Release v0.2.0](https://github.com/Jiyeong-kor/natural-korean-writing/releases/tag/v0.2.0) includes the application review workflow and updated reader-focused checks. To pin this version, replace `@main` with `@v0.2.0` in the installation command. Historical evaluations below remain scoped to their original versions.
+
 Install the skill in Claude, Claude Code, or Codex. Each method includes the same `SKILL.md` and `references/` folder, including the context and audience companion.
 
-The commands below use `@main` to install the current default-branch instructions. These differ from release `v0.1.0`. Installation and output checks of earlier revisions do not validate later changes; see the [validation scope for each version](#evaluation-and-validation).
+The commands below use `@main` to install the current default-branch instructions. They can differ from release `v0.2.0`. Installation and output checks of earlier revisions do not validate later changes; see the [validation scope for each version](#evaluation-and-validation).
 
 ### Claude Code and Codex
 

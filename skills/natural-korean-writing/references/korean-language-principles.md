@@ -213,3 +213,7 @@ Do not label every reason as a personal motivation or every completed action as 
 ## 10. Standalone target-language rereading
 
 Review the completed Korean without relying on an English gloss or private explanation to supply its meaning. Ask whether the intended reader can identify the action, target, relationship, and conclusion from the actual sentences. For a translation, compare with the real source separately for preservation of meaning; for a Korean original, do not manufacture an English source or require translation before revision. Review signals identify places to examine, not automatic reasons to replace words.
+
+## Check the first impression of a title or opening
+
+Before recommending a title or first sentence, read it on its own as the intended reader would. Distinguish the impression the writer wants from the impression the wording actually creates. Check whether that impression serves this audience and purpose; an accurate or unusual detail is not automatically an effective opening. If it points the reader toward the wrong subject, reconsider the selected detail as well as its wording. Preserve a deliberate reveal or an answer-first format when the genre or request calls for it.
