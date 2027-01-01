@@ -21,8 +21,8 @@ For an open-ended personal history, growth, or career-choice answer, identify th
 
 When the prompt asks why the applicant chose an employer, outline the strongest supported sequence before drafting:
 
-- **Work first:** one confirmed duty or service feature → the applicant's actual observation or reason for choosing that work → the experience or decision that makes the choice understandable.
-- **Applicant first:** one confirmed experience or way of working → what the applicant learned or chose on that basis → the specific employer duty or service that makes that choice relevant here.
+- **Work first:** identify a specific duty or service from official material, show the applicant's relevant capability through an actual action, explain how it could help with that work, and make the reason for choosing the employer readable across the passage.
+- **Applicant first:** use a confirmed experience to show a relevant interest or way of working, identify the employer's specific work that fits it, then explain the work the applicant wants to take on and why this employer is the place to do it.
 
 These are alternatives, not templates. The first sequence is useful when the employer's concrete work is the documented starting point. The second is useful when the applicant's experience supplies the clearest starting point. Do not reverse chronology or invent a reaction to make either sequence work. A brochure recap, a shared tool, or a claim that the applicant could do the work does not establish why they chose it. If the prompt also asks how the applicant would contribute, map that answer separately: name the work and the first supported action they could take. An intended contribution cannot fill an unsupported motive. Neither sequence requires all answers in the opening sentence or proof that no other employer does similar work.
 
